@@ -6,3 +6,9 @@ _mark-*.html
 .website-backups/
 .hero-src/
 .mkt-src/
+_previews/
+.impeccable/
+.site-src/
+.logo-src/
+PRODUCT.md
+DESIGN.md

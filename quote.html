@@ -3,144 +3,61 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FFFFFF">
-<title>Get a Free Quote — Shaped by Code</title>
-<meta name="description" content="Tell us about your business and get a free quote for marketing, a website, or a virtual receptionist. No pressure, no commitment. Hablamos español.">
+<meta name="theme-color" content="#111A2E">
+<title>Book a Free Call | Shaped by Code</title>
+<meta name="description" content="Book a free 15-minute call about Facebook and Instagram ads for your contracting business. No pressure, no commitment. Hablamos español.">
 <link rel="canonical" href="https://shapedbycode.com/quote.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shaped by Code">
+<meta property="og:title" content="Book a Free Call | Shaped by Code">
+<meta property="og:description" content="Book a free 15-minute call about Facebook and Instagram ads for your contracting business. No pressure, no commitment. Hablamos español.">
+<meta property="og:url" content="https://shapedbycode.com/quote.html">
+<meta property="og:image" content="https://shapedbycode.com/hero-truck.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#131313;--ink-2:#444;--muted:#6B6B6B;--line:#EAEAEA;--field:#D9DDDA;
-  --green:#16A05B;--green-dk:#0F7A43;--mint:#E8F6EE;--paper:#FFFFFF;--soft:#F7F7F5;
-  --display:'Bricolage Grotesque',system-ui,sans-serif;--body:'DM Sans',system-ui,Arial,sans-serif;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-button,input{font:inherit}
-.wrap{max-width:1160px;margin:0 auto;padding-inline:clamp(18px,4vw,40px)}
-.by{font-family:'Caveat',cursive;font-weight:700;font-size:1.25em;line-height:0;margin:0 2px}
-:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;z-index:50}
-.skip:focus{top:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:40px;padding:15px 24px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .2s ease}
-.btn:active{transform:scale(.97)}
-.btn.dark{background:var(--ink);color:#fff}
-.btn.dark:hover{background:#2a2a2a}
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500..800&family=Funnel+Sans:wght@400..700&family=JetBrains+Mono:wght@400..600&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=10">
 
-/* nav (same as homepage) */
-.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:19px;text-decoration:none;white-space:nowrap}
-.badge{width:34px;height:34px;border-radius:10px;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;flex:none}
-.nav-right{display:flex;align-items:center;gap:14px}
-.back{font-size:15px;font-weight:500;color:var(--ink-2);text-decoration:none}
-.back:hover{color:var(--ink)}
-.lang{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--green);background:var(--mint);border-radius:30px;padding:8px 14px 8px 11px;font:700 14px var(--body);cursor:pointer;color:var(--green-dk);transition:background .2s ease}
-.lang:hover{background:#d7efe1}
-.lang svg{width:17px;height:17px;flex:none}
-@media (max-width:560px){.back{display:none}.logo{font-size:17px}}
-
-/* page */
-.quote{padding-block:clamp(40px,6vw,76px) clamp(64px,8vw,100px)}
-.quote .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,72px);align-items:start}
-.eyebrow{display:inline-block;background:var(--mint);color:var(--green-dk);border-radius:30px;padding:6px 13px;font-size:13px;font-weight:700;margin:0 0 18px}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(42px,5.6vw,68px);line-height:.95;letter-spacing:-.045em;margin:0;text-wrap:balance}
-h1 em{font-style:normal;color:var(--green)}
-.lede{color:var(--ink-2);margin:20px 0 26px;max-width:42ch;font-size:clamp(17px,1.5vw,18.5px)}
-.checks{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:10px;font-weight:600;font-size:16px}
-.checks li{display:flex;gap:10px;align-items:flex-start}
-.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F7A43' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
-.demo-card{display:flex;align-items:center;gap:14px;background:var(--mint);border-radius:20px;padding:18px 20px;text-decoration:none;max-width:420px;transition:background .2s ease}
-.demo-card:hover{background:#dcf1e5}
-.demo-card .ring{flex:none;width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center}
-.demo-card .ring svg{width:20px;height:20px}
-.demo-card small{display:block;font-size:13.5px;color:var(--green-dk);font-weight:600}
-.demo-card b{font-family:var(--display);font-size:22px;letter-spacing:-.02em}
-
-/* form card */
-.card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3.4vw,38px);box-shadow:0 30px 60px -40px rgba(15,122,67,.35)}
-.card h2{font-family:var(--display);font-weight:800;font-size:clamp(24px,2.4vw,28px);letter-spacing:-.03em;line-height:1.1;margin:0 0 4px}
-.card .sub{margin:0 0 24px;color:var(--muted);font-size:15px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
-.wide{grid-column:1/-1}
-label{display:block;font-size:14px;font-weight:700;margin-bottom:7px}
-input[type=text],input[type=email],input[type=tel],input:not([type]){width:100%;min-height:52px;border:1.5px solid var(--field);border-radius:14px;background:#fff;color:var(--ink);padding:12px 14px;font-size:16px;transition:border-color .2s ease,box-shadow .2s ease}
-input:hover{border-color:#b9c2bd}
-input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 4px rgba(22,160,91,.16)}
-fieldset{border:0;padding:0;margin:0;min-width:0}
-legend{font-size:14px;font-weight:700;margin-bottom:10px;padding:0}
-.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.option{position:relative;margin:0;padding:16px 16px 16px 48px;border:1.5px solid var(--field);border-radius:16px;cursor:pointer;font-weight:400;transition:border-color .2s ease,background .2s ease}
-.option input{position:absolute;opacity:0;width:1px;height:1px}
-.option::before{content:"";position:absolute;left:16px;top:18px;width:20px;height:20px;border-radius:50%;border:2px solid #b9c2bd;background:#fff;transition:all .2s ease}
-.option strong{display:block;font-size:16px;line-height:1.3}
-.option small{display:block;font-size:14px;line-height:1.45;color:var(--muted);margin-top:3px}
-.option .price{color:var(--green-dk);font-weight:700}
-.option:hover{border-color:#b9c2bd}
-.option:has(input:checked){border-color:var(--green);background:var(--mint)}
-.option:has(input:checked)::before{border-color:var(--green);background:var(--green);box-shadow:inset 0 0 0 4px #fff}
-.option:has(input:focus-visible){outline:3px solid var(--green);outline-offset:3px}
-form .btn{width:100%;min-height:56px;font-size:16px}
-form .btn:disabled{opacity:.7;cursor:wait}
-.form-note{margin:0;color:var(--muted);font-size:13px;text-align:center}
-.form-note a{text-decoration:underline;text-underline-offset:3px}
-#quote-status{margin:0;font-size:15px;line-height:1.5;background:var(--mint);border-radius:14px;color:var(--green-dk);font-weight:600;padding:14px 16px}
-#quote-status.err{background:#FDECEC;color:#9B1C1C}
-#quote-status:empty{display:none}
-@media (max-width:860px){.quote .wrap{grid-template-columns:1fr}.lede{max-width:none}}
-@media (max-width:520px){form{grid-template-columns:1fr}.options{grid-template-columns:1fr}}
-
-/* footer (same as homepage) */
-footer{border-top:1px solid var(--line);padding-block:40px 28px;font-size:14px;color:var(--ink-2)}
-footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:26px}
-footer a{text-decoration:none}
-footer a:hover{text-decoration:underline;text-underline-offset:3px}
-footer .col{display:flex;flex-direction:column;gap:6px}
-footer .col h4{margin:0 0 4px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-footer small{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12.5px}
-@media (max-width:760px){footer .wrap{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
 </head>
 <body>
-<a class="skip" href="#main" data-es="Ir al formulario">Skip to the quote form</a>
-
-<header class="nav">
+<a class="skip" href="#main" data-es="Saltar al contenido">Skip to content</a>
+<header class="hdr">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Shaped by Code home"><span class="badge" aria-hidden="true">sc</span>shaped <span class="by">by</span> code</a>
-    <div class="nav-right">
-      <a class="back" href="/" data-es="← Volver al sitio">← Back to website</a>
+    <a class="logo" href="index.html" aria-label="Shaped by Code home"><img class="badge" src="logo-sc.png" alt="" width="34" height="34">shaped <span class="by">by</span> code</a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="index.html" data-es="Inicio">Home</a>
+      <a href="services.html" data-es="Servicios">Services</a>
+      <a href="pricing.html" data-es="Precios">Pricing</a>
+      <a href="about.html" data-es="Nosotros">About</a>
+      <a href="faq.html" data-es="Preguntas">FAQ</a>
+      <a class="menu-book" href="quote.html" data-es="Agenda una llamada →">Book a call →</a>
+    </nav>
+    <div class="hdr-r">
       <button class="lang" id="lang" type="button" lang="es"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><span id="lang-label">Español</span></button>
+      <a class="btn primary" href="quote.html" data-es="Agenda una llamada">Book a call</a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </header>
-
-<main class="quote" id="main">
-  <div class="wrap">
-    <div class="intro">
-      <p class="eyebrow" data-es="Cotización gratis · Sin presión">Free quote · No pressure</p>
-      <h1 data-es="Hagamos crecer <em>tu negocio.</em>">Let’s grow <em>your business.</em></h1>
-      <p class="lede" data-es="Cuéntanos un poco sobre tu negocio. Te llamamos para hablar de tu plan y darte un precio claro, sin compromiso.">Tell us a little about your business. We’ll call you to talk through your plan and give you a clear price, with no commitment.</p>
-      <ul class="checks">
-        <li data-es="Anuncios en Facebook, Instagram y Google">Facebook, Instagram &amp; Google ads</li>
-        <li data-es="Sitios web a la medida">Custom websites</li>
-        <li data-es="Cotización gratis, sin compromiso">Free quote, no commitment</li>
-        <li data-es="Siempre a tu lado, antes y después">We stay by your side, before and after launch</li>
-        <li>Hablamos español</li>
+<main id="main">
+<section>
+  <div class="wrap book">
+    <div>
+      <h1 data-es="Agenda tu llamada gratis de 15 minutos.">Book your free 15-minute call.</h1>
+      <p class="lede" style="margin-top:16px" data-es="Cuéntanos un poco de tu negocio. Te contactamos para escoger una hora y hablar de tu zona, tu oficio y tu presupuesto. Sin compromiso.">Tell us a little about your business. We’ll reach out to pick a time and talk through your area, your trade and your budget. No commitment.</p>
+      <ul class="side-list">
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b data-es="Te decimos claro si te conviene">A straight answer</b><span data-es="Si los anuncios no tienen sentido para ti, te lo decimos.">If ads don’t make sense for you, we’ll say so.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b data-es="Ves ejemplos para tu oficio">Examples for your trade</b><span data-es="Cómo se verían tus anuncios y a quién llegarían.">What your ads would look like and who they’d reach.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b data-es="Un precio claro">A clear price</b><span data-es="Desde $0 al mes, con garantía de 60 días.">From $0 a month, with a 60-day guarantee.</span></div></li>
       </ul>
-      <a class="demo-card" href="tel:+19792706057">
-        <span class="ring" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
-        <span><small data-es="¿Quieres oír a la recepcionista primero?">Want to hear the receptionist first?</small><b>979-270-6057</b></span>
-      </a>
+      <a class="call-card" href="tel:+13464912131"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.7 2.8-1.8 3.4a16 16 0 0 0 6 6l3.4-1.8 2.8.7a2 2 0 0 1 1.8 2z"/></svg></span><span><small data-es="¿Prefieres llamar?">Rather call?</small><b>346-491-2131</b></span></a>
     </div>
-
     <div class="card">
       <h2 data-es="Cuéntanos de tu negocio">Tell us about your business</h2>
       <p class="sub" data-es="Toma menos de un minuto.">Takes less than a minute.</p>
@@ -149,86 +66,89 @@ footer small{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
         <div><label for="company" data-es="Nombre del negocio">Business name</label><input id="company" name="company" autocomplete="organization" required maxlength="160"></div>
         <div><label for="phone" data-es="Teléfono">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="40"></div>
         <div><label for="email" data-es="Correo electrónico">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+        <div class="wide"><label for="trade" data-es="Tu oficio">Your trade</label>
+          <select id="trade" name="trade" required>
+            <option value="" data-es="Escoge uno">Choose one</option>
+            <option value="concrete" data-es="Concreto">Concrete</option>
+            <option value="roofing" data-es="Techos">Roofing</option>
+            <option value="plumbing" data-es="Plomería">Plumbing</option>
+            <option value="hvac" data-es="Aire acondicionado">HVAC</option>
+            <option value="landscaping" data-es="Jardinería">Landscaping</option>
+            <option value="fencing" data-es="Cercas">Fencing</option>
+            <option value="remodeling" data-es="Remodelación">Remodeling</option>
+            <option value="other" data-es="Otro">Other</option>
+          </select>
+        </div>
         <fieldset class="wide">
-          <legend data-es="¿Qué necesitas?">What do you need?</legend>
-          <div class="options">
-            <label class="option" for="service-website"><input type="radio" id="service-website" name="service" value="website" required><strong data-es="Sitio web">Website</strong><small data-es="Un sitio que te trae clientes">A site that brings in customers</small></label>
-            <label class="option" for="service-automation"><input type="radio" id="service-automation" name="service" value="automation" required><strong data-es="Recepcionista virtual">Virtual receptionist</strong><small data-es="Contesta tus llamadas cuando estás ocupado">Answers your calls when you’re busy</small></label>
-            <label class="option" for="service-marketing"><input type="radio" id="service-marketing" name="service" value="marketing" required><strong data-es="Marketing y anuncios">Marketing &amp; ads</strong><small data-es="Facebook, Instagram y Google que te traen clientes">Facebook, Instagram and Google ads that bring customers</small></label>
-            <label class="option" for="service-both"><input type="radio" id="service-both" name="service" value="both" required><strong data-es="Más de uno">More than one</strong><small data-es="Una combinación, con soporte continuo">A mix of these, with ongoing support</small></label>
+          <legend data-es="¿Qué plan te interesa?">Which plan are you interested in?</legend>
+          <div class="opts">
+            <label class="opt" for="plan-starter"><input type="radio" id="plan-starter" name="service" value="starter" required><strong>Starter · $600</strong><small data-es="Para probar anuncios por primera vez">For trying ads for the first time</small></label>
+            <label class="opt" for="plan-growth"><input type="radio" id="plan-growth" name="service" value="growth" required><strong>Growth · $900</strong><small data-es="Más anuncios, videos y publicaciones">More ads, videos and posts</small></label>
+            <label class="opt" for="plan-pro"><input type="radio" id="plan-pro" name="service" value="pro" required><strong>Pro · $1,200</strong><small data-es="Todo, con CRM y seguimiento automático">Everything, with CRM and automatic follow-up</small></label>
+            <label class="opt" for="plan-commission"><input type="radio" id="plan-commission" name="service" value="commission" required><strong data-es="Pago por trabajo · $0">Pay per job · $0</strong><small data-es="5% de cada trabajo cerrado con los anuncios">5% of each job signed from the ads</small></label>
+            <label class="opt wide" for="plan-unsure" style="grid-column:1/-1"><input type="radio" id="plan-unsure" name="service" value="not-sure" required><strong data-es="Todavía no sé">Not sure yet</strong><small data-es="Te ayudamos a escoger en la llamada">We’ll help you pick on the call</small></label>
           </div>
         </fieldset>
-        <button class="btn dark wide" type="submit" data-es="Pedir mi cotización gratis ↗">Get my free quote ↗</button>
-        <p class="form-note wide" data-es="Tus datos se envían de forma segura a través de Formspree. Lee nuestra <a href=&quot;privacy.html&quot;>política de privacidad</a>.">Your details are sent securely through Formspree. Read our <a href="privacy.html">privacy policy</a>.</p>
+        <button class="btn primary wide" type="submit"><span data-es="Agendar mi llamada gratis">Book my free call</span> <span class="arr" aria-hidden="true">→</span></button>
+        <p class="form-note wide" data-es="Tus datos se envían de forma segura con Formspree. Lee nuestra <a href=&quot;privacy.html&quot;>política de privacidad</a>.">Your details are sent securely through Formspree. Read our <a href="privacy.html">privacy policy</a>.</p>
         <p id="quote-status" class="wide" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
+</section>
 </main>
-
-<footer>
+<footer class="ftr">
   <div class="wrap">
-    <div class="col">
-      <a class="logo" href="/"><span class="badge" aria-hidden="true">sc</span>shaped <span class="by">by</span> code</a>
-      <span style="margin-top:8px" data-es="Marketing, sitios web y recepción virtual para negocios locales.">Marketing, websites &amp; virtual reception for local businesses.</span>
+    <div>
+      <a class="logo" href="index.html"><img class="badge" src="logo-sc.png" alt="" width="34" height="34">shaped <span class="by">by</span> code</a>
+      <p class="tag-line" data-es="Anuncios en Facebook e Instagram para contratistas de servicios del hogar en Houston. Hablamos español.">Facebook &amp; Instagram ads for home-service contractors in Houston. Hablamos español.</p>
     </div>
-    <div class="col">
-      <h4 data-es="Contacto">Contact</h4>
-      <a href="tel:+13464912131">346-491-2131</a>
-      <a href="mailto:shapedbycode@gmail.com">shapedbycode@gmail.com</a>
-      <a href="https://www.instagram.com/shapedbycode/" target="_blank" rel="noopener noreferrer">Instagram · @shapedbycode</a>
-    </div>
-    <div class="col">
-      <h4 data-es="Legal">Legal</h4>
-      <a href="privacy.html" data-es="Política de privacidad">Privacy policy</a>
-      <a href="terms.html" data-es="Términos de servicio">Terms of Service</a>
-      <a href="cookies.html" data-es="Configuración de cookies">Cookie settings</a>
-    </div>
-    <small>© <span id="year">2026</span> Shaped by Code. <span data-es="Todos los derechos reservados.">All rights reserved.</span></small>
+    <div><h2 class="fh" data-es="Páginas">Pages</h2><ul>
+<li><a href="index.html" data-es="Inicio">Home</a></li>
+<li><a href="services.html" data-es="Servicios">Services</a></li>
+<li><a href="pricing.html" data-es="Precios">Pricing</a></li>
+<li><a href="about.html" data-es="Nosotros">About</a></li>
+<li><a href="faq.html" data-es="Preguntas">FAQ</a></li>
+</ul></div>
+    <div><h2 class="fh" data-es="Contacto">Contact</h2><ul>
+<li><a href="tel:+13464912131">346-491-2131</a></li>
+<li><a href="mailto:shapedbycode@gmail.com">shapedbycode@gmail.com</a></li>
+<li><a href="https://www.instagram.com/shapedbycode/" target="_blank" rel="noopener noreferrer">Instagram · @shapedbycode</a></li>
+<li><a href="quote.html" data-es="Agenda una llamada">Book a call</a></li>
+</ul></div>
+    <div><h2 class="fh">Legal</h2><ul>
+<li><a href="privacy.html" data-es="Privacidad">Privacy policy</a></li>
+<li><a href="terms.html" data-es="Términos">Terms of service</a></li>
+<li><a href="cookies.html" data-es="Cookies">Cookie settings</a></li>
+</ul></div>
+    <div class="base"><span>© <span id="year">2026</span> Shaped by Code · Houston, TX</span><span data-es="Los anuncios, clientes y números que ves aquí son ejemplos ilustrativos.">Ads, leads and numbers shown on this site are illustrative examples.</span></div>
   </div>
 </footer>
-
+<script src="assets/site.js?v=2" defer></script>
 <script>
 (function(){
-  document.getElementById('year').textContent=new Date().getFullYear();
-
-  // language (shares the homepage's saved choice)
-  var els=[].slice.call(document.querySelectorAll('[data-es]'));
-  els.forEach(function(el){el.dataset.en=el.innerHTML});
-  function setLang(l,keep){
-    document.documentElement.lang=l;
-    els.forEach(function(el){el.innerHTML=el.dataset[l]});
-    var lb=document.getElementById('lang');
-    document.getElementById('lang-label').textContent=l==='es'?'English':'Español';
-    lb.lang=l==='es'?'en':'es';
-    lb.setAttribute('aria-label',l==='es'?'View this page in English':'Ver esta página en español');
-    if(keep)try{localStorage.setItem('sbc-lang',l)}catch(e){}
-  }
-  var saved=null;try{saved=localStorage.getItem('sbc-lang')}catch(e){}
-  setLang(saved==='es'?'es':'en');
-  document.getElementById('lang').addEventListener('click',function(){setLang(document.documentElement.lang==='es'?'en':'es',true)});
   function t(en,es){return document.documentElement.lang==='es'?es:en}
-
-  // form
   var form=document.getElementById('quote-form'),status=document.getElementById('quote-status'),btn=form.querySelector('button[type="submit"]');
   var endpoint=form.dataset.formspreeEndpoint.trim();
   var ready=/^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(endpoint);
-  var requested=new URLSearchParams(location.search).get('service');
-  if(['website','automation','marketing','both'].indexOf(requested)>-1)form.elements.service.value=requested;
+  var q=new URLSearchParams(location.search),requested=q.get('plan')||q.get('service');
+  if(['starter','growth','pro','commission','not-sure'].indexOf(requested)>-1)form.elements.service.value=requested;
   function say(msg,err){status.textContent=msg;status.classList.toggle('err',!!err)}
+  form.addEventListener('input',function(e){if(e.target.getAttribute('aria-invalid'))e.target.removeAttribute('aria-invalid')});
   form.addEventListener('submit',function(e){
     e.preventDefault();
     if(!form.checkValidity()){
       var bad=form.querySelector(':invalid');
-      say(bad&&bad.name==='service'?t('Please choose what you need: website, receptionist, marketing, or more than one.','Elige lo que necesitas: sitio web, recepcionista, marketing o más de uno.'):bad&&bad.type==='email'?t('Please check your email address.','Revisa tu correo electrónico.'):t('Please fill in every field so we can reach you.','Llena todos los campos para poder contactarte.'),true);
+      [].forEach.call(form.querySelectorAll('input:invalid,select:invalid'),function(el){if(el.type!=='radio')el.setAttribute('aria-invalid','true')});
+      say(bad&&bad.name==='service'?t('Choose a plan, or pick “Not sure yet”.','Escoge un plan, o marca “Todavía no sé”.'):bad&&bad.type==='email'?t('Check your email address. It should look like name@example.com.','Revisa tu correo. Debe verse como nombre@ejemplo.com.'):bad&&bad.name==='trade'?t('Choose your trade so we can bring the right examples.','Escoge tu oficio para traer los ejemplos correctos.'):t('Fill in every field so we can reach you.','Llena todos los campos para poder contactarte.'),true);
       if(bad)bad.focus();
       return;
     }
-    if(!ready){say(t("Quote requests aren't connected yet. Nothing was sent. Please email shapedbycode@gmail.com.",'Las solicitudes aún no están conectadas. No se envió nada. Escríbenos a shapedbycode@gmail.com.'),true);return}
+    if(!ready){say(t('The form isn’t connected right now, so nothing was sent. Call 346-491-2131 or email shapedbycode@gmail.com.','El formulario no está conectado, así que no se envió nada. Llama al 346-491-2131 o escribe a shapedbycode@gmail.com.'),true);return}
     var label=btn.innerHTML;btn.disabled=true;btn.textContent=t('Sending…','Enviando…');say('');
     fetch(endpoint,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})
-      .then(function(r){if(!r.ok)throw new Error('rejected');form.reset();say(t('Thanks! Your request was sent. We’ll call you soon to talk through your plan.','¡Gracias! Tu solicitud fue enviada. Te llamaremos pronto para hablar de tu plan.'))})
-      .catch(function(){say(t('We couldn’t send your request. Your details are still here, so please try again or call 346-491-2131.','No pudimos enviar tu solicitud. Tus datos siguen aquí; inténtalo de nuevo o llama al 346-491-2131.'),true)})
+      .then(function(r){if(!r.ok)throw new Error('rejected');form.reset();say(t('Sent. We’ll reach out soon to set up your free 15-minute call.','Enviado. Te contactamos pronto para agendar tu llamada gratis de 15 minutos.'))})
+      .catch(function(){say(t('We couldn’t send your request. Your details are still here, so try again or call 346-491-2131.','No pudimos enviar tu solicitud. Tus datos siguen aquí; inténtalo de nuevo o llama al 346-491-2131.'),true)})
       .then(function(){btn.disabled=false;btn.innerHTML=label});
   });
 })();
