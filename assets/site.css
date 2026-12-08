@@ -442,3 +442,12 @@ legend{font-size:14px;font-weight:650;margin-bottom:8px;padding:0}
 .cmp .ml{font-family:var(--sans)}
 
 .ftr .badge{border-color:transparent}
+.pstrip.two{grid-template-columns:repeat(2,1fr)}
+.pstrip.two b{font-size:20px}
+.pstrip.two small{font-size:15px}
+@media (max-width:860px){.pstrip.two{grid-template-columns:1fr}.pstrip.two a{border-right:0;border-bottom:1px solid var(--line)}.pstrip.two a:last-child{border-bottom:0}}
+.ppj .contact-list{margin-top:0;font-size:16px}
+.ppj .contact-list span{color:var(--on-dark-2)}
+.ppj .contact-list a{color:#fff;font-weight:650;text-underline-offset:3px}
+.ppj .contact-list li{grid-template-columns:18px auto minmax(0,1fr);column-gap:8px}
+.ppj .contact-list a{overflow-wrap:anywhere}

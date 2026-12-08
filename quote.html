@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500..800&family=Funnel+Sans:wght@400..700&family=JetBrains+Mono:wght@400..600&family=Caveat:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=12">
+<link rel="stylesheet" href="assets/site.css?v=13">
 
 </head>
 <body>
@@ -54,7 +54,7 @@
       <ul class="side-list">
         <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b data-es="Te decimos claro si te conviene">A straight answer</b><span data-es="Si los anuncios no tienen sentido para ti, te lo decimos.">If ads don’t make sense for you, we’ll say so.</span></div></li>
         <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b data-es="Ves ejemplos para tu oficio">Examples for your trade</b><span data-es="Cómo se verían tus anuncios y a quién llegarían.">What your ads would look like and who they’d reach.</span></div></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b data-es="Un precio claro">A clear price</b><span data-es="Desde $0 al mes, con garantía de 60 días.">From $0 a month, with a 60-day guarantee.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b data-es="Un precio claro">A clear price</b><span data-es="Un número claro para tu negocio, con garantía de 60 días.">A straight number for your business, with a 60-day guarantee.</span></div></li>
       </ul>
       <a class="call-card" href="tel:+13464912131"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.7 2.8-1.8 3.4a16 16 0 0 0 6 6l3.4-1.8 2.8.7a2 2 0 0 1 1.8 2z"/></svg></span><span><small data-es="¿Prefieres llamar?">Rather call?</small><b>346-491-2131</b></span></a>
     </div>
@@ -80,12 +80,11 @@
           </select>
         </div>
         <fieldset class="wide">
-          <legend data-es="¿Qué plan te interesa?">Which plan are you interested in?</legend>
+          <legend data-es="¿Qué opción te interesa?">Which option are you interested in?</legend>
           <div class="opts">
-            <label class="opt" for="plan-growth"><input type="radio" id="plan-growth" name="service" value="growth" required><strong>Growth · $900</strong><small data-es="Anuncios, y llamamos y agendamos a cada cliente">Ads, and we call and book every customer</small></label>
-            <label class="opt" for="plan-pro"><input type="radio" id="plan-pro" name="service" value="pro" required><strong>Pro · $1,200</strong><small data-es="Todo, con CRM y seguimiento automático">Everything, with CRM and automatic follow-up</small></label>
-            <label class="opt" for="plan-commission"><input type="radio" id="plan-commission" name="service" value="commission" required><strong data-es="Pago por trabajo · $0">Pay per job · $0</strong><small data-es="Llamamos y agendamos; 5% de cada trabajo cerrado">We call and book; 5% of each job you close</small></label>
-            <label class="opt" for="plan-unsure"><input type="radio" id="plan-unsure" name="service" value="not-sure" required><strong data-es="Todavía no sé">Not sure yet</strong><small data-es="Te ayudamos a escoger en la llamada">We’ll help you pick on the call</small></label>
+            <label class="opt" for="plan-ads"><input type="radio" id="plan-ads" name="service" value="ads" required><strong data-es="Solo anuncios">Ads only</strong><small data-es="Hacemos tus anuncios; tú llamas y cierras">We run your ads; you call and close</small></label>
+            <label class="opt" for="plan-booked"><input type="radio" id="plan-booked" name="service" value="booked" required><strong data-es="Anuncios + agendamos el trabajo">Ads + we book the job</strong><small data-es="Llamamos, cerramos y lo ponemos en tu calendario">We call, close and put it on your calendar</small></label>
+            <label class="opt" for="plan-unsure" style="grid-column:1/-1"><input type="radio" id="plan-unsure" name="service" value="not-sure" required><strong data-es="Todavía no sé">Not sure yet</strong><small data-es="Te ayudamos a escoger en la llamada">We’ll help you pick on the call</small></label>
           </div>
         </fieldset>
         <button class="btn primary wide" type="submit"><span data-es="Agendar mi llamada gratis">Book my free call</span> <span class="arr" aria-hidden="true">→</span></button>
@@ -131,7 +130,7 @@
   var endpoint=form.dataset.formspreeEndpoint.trim();
   var ready=/^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(endpoint);
   var q=new URLSearchParams(location.search),requested=q.get('plan')||q.get('service');
-  if(['starter','growth','pro','commission','not-sure'].indexOf(requested)>-1)form.elements.service.value=requested;
+  if(['ads','booked','not-sure'].indexOf(requested)>-1)form.elements.service.value=requested;
   function say(msg,err){status.textContent=msg;status.classList.toggle('err',!!err)}
   form.addEventListener('input',function(e){if(e.target.getAttribute('aria-invalid'))e.target.removeAttribute('aria-invalid')});
   form.addEventListener('submit',function(e){
@@ -139,7 +138,7 @@
     if(!form.checkValidity()){
       var bad=form.querySelector(':invalid');
       [].forEach.call(form.querySelectorAll('input:invalid,select:invalid'),function(el){if(el.type!=='radio')el.setAttribute('aria-invalid','true')});
-      say(bad&&bad.name==='service'?t('Choose a plan, or pick “Not sure yet”.','Escoge un plan, o marca “Todavía no sé”.'):bad&&bad.type==='email'?t('Check your email address. It should look like name@example.com.','Revisa tu correo. Debe verse como nombre@ejemplo.com.'):bad&&bad.name==='trade'?t('Choose your trade so we can bring the right examples.','Escoge tu oficio para traer los ejemplos correctos.'):t('Fill in every field so we can reach you.','Llena todos los campos para poder contactarte.'),true);
+      say(bad&&bad.name==='service'?t('Choose an option, or pick “Not sure yet”.','Escoge una opción, o marca “Todavía no sé”.'):bad&&bad.type==='email'?t('Check your email address. It should look like name@example.com.','Revisa tu correo. Debe verse como nombre@ejemplo.com.'):bad&&bad.name==='trade'?t('Choose your trade so we can bring the right examples.','Escoge tu oficio para traer los ejemplos correctos.'):t('Fill in every field so we can reach you.','Llena todos los campos para poder contactarte.'),true);
       if(bad)bad.focus();
       return;
     }
